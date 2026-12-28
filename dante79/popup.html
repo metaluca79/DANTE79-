@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<style>
+body{width:320px;margin:0;padding:16px;background:#1b0636;color:#fff;font-family:Arial,Helvetica,sans-serif}
+h1{font-size:19px;margin:0 0 4px}
+p.sub{margin:0 0 12px;color:#cdbcf5;font-size:13px}
+#status{background:#2c1152;border:1px solid #7c3aed;border-radius:10px;padding:9px 11px;font-size:13.5px;margin-bottom:12px;line-height:1.35}
+#toggle{width:100%;padding:14px;border:0;border-radius:12px;background:#7c3aed;color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+#toggle.stop{background:#b91c1c}
+label{display:block;font-size:14px;margin:12px 0 5px;color:#e9e2ff}
+select{width:100%;padding:9px;border-radius:9px;border:1px solid #7c3aed;background:#2c1152;color:#fff;font-size:14.5px}
+.check{display:flex;align-items:center;gap:9px;font-size:14.5px;margin:11px 0;cursor:pointer}
+.check input{width:19px;height:19px;accent-color:#8b5cf6}
+input[type=range]{width:100%;accent-color:#8b5cf6}
+#last{margin-top:12px;font-size:13.5px;line-height:1.4;color:#e9e2ff}
+#last b{color:#fff}
+a{color:#c4b5fd;font-size:13.5px}
+.foot{margin-top:14px;text-align:center}
+</style></head><body>
+<h1>🎮 DANTE79</h1>
+<p class="sub">Voci e testi del gioco in streaming, tradotti in italiano.</p>
+<div id="status">Controllo...</div>
+<button id="toggle">▶ Avvia traduzione</button>
+
+<label for="textMode">Testi a schermo (sottotitoli e menu)</label>
+<select id="textMode">
+  <option value="full">Schermata completa (consigliata)</option>
+  <option value="subtitles">Solo banda sottotitoli (più veloce)</option>
+  <option value="off">Non tradurre i testi</option>
+</select>
+
+<label for="sourceLang">Lingua del gioco</label>
+<select id="sourceLang">
+  <option value="en-US">Inglese</option>
+  <option value="en-GB">Inglese (UK)</option>
+  <option value="es-ES">Spagnolo</option>
+  <option value="fr-FR">Francese</option>
+  <option value="de-DE">Tedesco</option>
+  <option value="ja-JP">Giapponese</option>
+</select>
+
+<label class="check"><input type="checkbox" id="voice" checked> Voce italiana che legge la traduzione</label>
+<label class="check"><input type="checkbox" id="subtitles" checked> Sottotitoli italiani a schermo</label>
+<label class="check"><input type="checkbox" id="readTexts"> Leggi a voce anche i testi a schermo</label>
+<label class="check"><input type="checkbox" id="duck" checked> Abbassa audio gioco mentre parla</label>
+
+<label for="rate">Velocità voce italiana</label>
+<input type="range" id="rate" min="0.85" max="1.45" step="0.05" value="1.12">
+
+<label for="source">Ascolta da</label>
+<select id="source">
+  <option value="tab">Audio della scheda del gioco (consigliato)</option>
+  <option value="mic">Microfono (voci dalle casse)</option>
+</select>
+
+<div id="last"></div>
+<div class="foot"><a href="#" id="setup">Prima installazione e modello Brave</a></div>
+<script src="popup.js"></script>
+</body></html>

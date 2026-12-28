@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Guida - DANTE79</title>
+<style>
+body{margin:0;background:#16042c;color:#f3efff;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:28px 22px 50px}
+h1{font-size:28px} h2{color:#c4b5fd;margin-top:30px}
+code{background:#2c1152;border:1px solid #7c3aed;border-radius:7px;padding:2px 8px;color:#fff}
+li{margin:7px 0} .box{background:#22104a;border:1px solid #7c3aed;border-radius:14px;padding:14px 18px}
+button{padding:12px 18px;border:0;border-radius:11px;background:#7c3aed;color:#fff;font-size:16px;font-weight:700;cursor:pointer;margin:6px 8px 6px 0}
+#msg{margin-top:10px;color:#cdbcf5}
+</style></head><body><main>
+<h1>🎮 DANTE79 — Guida</h1>
+<p>Traduce in italiano le <b>voci</b> e i <b>testi a schermo</b> (sottotitoli, menu, schermata completa) dei giochi in streaming aperti in Brave: la traduzione viene <b>letta a voce in italiano</b> e mostrata a schermo sopra il gioco, con qualche secondo di ritardo.</p>
+
+<h2>1. Installa l'estensione in Brave</h2>
+<ol>
+<li>Estrai il file ZIP in una cartella (tasto destro → Estrai tutto).</li>
+<li>In Brave apri <code>brave://extensions</code></li>
+<li>Attiva <b>Modalità sviluppatore</b> (in alto a destra).</li>
+<li>Clicca <b>Carica estensione non pacchettizzata</b> e scegli la cartella estratta che contiene il file <code>manifest.json</code>.</li>
+<li>Fissa l'icona viola dell'estensione nella barra di Brave (icona puzzle → puntina).</li>
+</ol>
+
+<h2>2. Prepara il modello vocale inglese di Brave (una sola volta)</h2>
+<div class="box">
+<p>Serve <b>Brave 1.100 o superiore</b> (controlla in <code>brave://settings/help</code>). Il riconoscimento delle voci in inglese avviene sul tuo PC, senza inviare l'audio in rete.</p>
+<ol>
+<li>Apri <code>brave://settings/privacy</code></li>
+<li>Cerca <b>On-device speech recognition</b> e seleziona <b>English</b> (o attiva l'interruttore). Scarica circa <b>700 MB</b>: fallo con connessione veloce.</li>
+<li>Se la voce non c'è: apri <code>brave://flags/#brave-on-device-speech-recognition</code>, metti <b>Enabled</b>, clicca <b>Relaunch</b>, poi ripeti il punto 1.</li>
+<li>Per controllare che il download sia finito: <code>brave://components</code> → <b>Brave On-Device Speech Models</b> deve avere una versione diversa da 0.0.0.0.</li>
+</ol>
+<button id="installModel">Scarica modello inglese Brave</button>
+<button id="testVoice">Prova la voce italiana</button>
+<button id="micPerm">Consenti microfono (solo se usi il microfono)</button>
+<div id="msg"></div>
+</div>
+
+<h2>3. Gioca con la traduzione</h2>
+<ol>
+<li>Apri il gioco in streaming in Brave (Xbox Cloud Gaming, Amazon Luna, GeForce NOW...) e metti l'audio del gioco in <b>inglese</b>.</li>
+<li>Clicca l'icona dell'estensione → <b>▶ Avvia traduzione</b>.</li>
+<li>Le voci vengono lette in italiano e i testi a schermo compaiono tradotti in riquadri viola sopra gli originali. Per fermare: icona → <b>⏹ Ferma traduzione</b>.</li>
+</ol>
+
+<h2>Consigli e limiti onesti</h2>
+<ul>
+<li>C'è un ritardo di alcuni secondi: è normale, la frase deve finire prima di essere tradotta.</li>
+<li>Musica forte, esplosioni e voci sovrapposte possono confondere l'ascolto. Se il gioco ha i sottotitoli in inglese, attivali: i testi a schermo aiutano molto.</li>
+<li><b>Schermata completa</b> legge menu e testi ovunque, ma è più lenta; <b>Solo banda sottotitoli</b> è più veloce durante i dialoghi. Puoi cambiare dal menu dell'estensione (ferma e riavvia per applicare).</li>
+<li>Se la voce italiana suona con accento inglese, installa una voce italiana in Windows: Impostazioni → Data/ora e lingua → Lingua → aggiungi Italiano con sintesi vocale.</li>
+<li>La lettura dei testi avviene sul PC; per tradurre le frasi l'estensione usa un servizio gratuito di traduzione online, quindi serve la connessione.</li>
+<li>Funziona solo con giochi aperti in una scheda di Brave, non con giochi installati sul PC.</li>
+</ul>
+<script src="setup.js"></script>
+</main></body></html>

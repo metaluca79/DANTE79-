@@ -1,0 +1,49 @@
+DANTE79 - estensione per Brave/Chrome
+Traduce in italiano voci e testi dei giochi in streaming.
+Progetto gratuito e open source, pronto per GitHub: vedi README.md,
+LICENSE (MIT) e CONTRIBUTING.md nella cartella principale.
+Traduce voci e testi a schermo (sottotitoli, menu, schermata completa)
+dei giochi in streaming: voce italiana + sottotitoli + riquadri tradotti
+sopra i testi originali. Ritardo di alcuni secondi: e' normale.
+
+INSTALLAZIONE (una sola volta)
+1. Estrai questo ZIP in una cartella (tasto destro -> Estrai tutto).
+2. In Brave apri:  brave://extensions
+3. Attiva "Modalita sviluppatore" (in alto a destra).
+4. Clicca "Carica estensione non pacchettizzata" e scegli la cartella
+   "dante79" (quella che contiene manifest.json).
+5. Fissa l'icona viola nella barra di Brave (icona puzzle -> puntina).
+
+MODELLO VOCALE INGLESE DI BRAVE (una sola volta, circa 700 MB)
+Serve Brave 1.100 o superiore (controlla in brave://settings/help).
+1. Apri:  brave://settings/privacy
+2. Cerca "On-device speech recognition" e seleziona "English"
+   (o attiva l'interruttore). Fallo con connessione veloce.
+3. Se la voce non c'e': apri brave://flags/#brave-on-device-speech-recognition
+   metti "Enabled", clicca "Relaunch", poi ripeti dal punto 1.
+4. Controllo download finito: brave://components ->
+   "Brave On-Device Speech Models" versione diversa da 0.0.0.0.
+
+USO
+1. Apri il gioco in streaming in Brave (Xbox Cloud, Luna, GeForce NOW...)
+   con audio del gioco in inglese. Attiva anche i sottotitoli inglesi
+   del gioco se ci sono: aiutano molto.
+2. Clicca l'icona dell'estensione -> "Avvia traduzione".
+3. Per fermare: icona -> "Ferma traduzione".
+Nel menu dell'estensione puoi scegliere: schermata completa oppure solo
+banda sottotitoli (piu' veloce), voce italiana si/no, sottotitoli si/no,
+lettura dei testi a schermo, velocita' della voce.
+
+NOTE ONESTE
+- Solo voce italiana, senza sottotitoli: attiva "Voce italiana che
+  legge la traduzione" e disattiva "Sottotitoli italiani a schermo".
+  I sottotitoli del gioco si spengono solo nelle impostazioni del gioco.
+- La voce arriva con qualche secondo di ritardo e non e' perfettamente
+  sincronizzata: deve prima ascoltare, riconoscere e tradurre la frase.
+- Musica forte ed esplosioni possono confondere l'ascolto delle voci.
+- Schermata completa legge menu e testi ovunque ma e' piu' lenta.
+- Se la voce italiana ha accento inglese, installa una voce italiana
+  in Windows (Impostazioni -> Data/ora e lingua -> Lingua).
+- Voci riconosciute sul PC; traduzione delle frasi tramite servizio
+  gratuito online (serve connessione). Testi letti sul PC (OCR).
+- Funziona solo con giochi in una scheda di Brave, non installati.
